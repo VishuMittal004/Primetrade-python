@@ -1,10 +1,12 @@
-# 🚀 Binance Futures Testnet Trading Bot
+> **⚠ NOTE:** A task-link mismatch occurred during the hiring process — the assignment provided in the role email differed from the one referenced in the submission form. To ensure no requirement was missed, both projects were completed and submitted separately.
+
+# Binance Futures Testnet Trading Bot
 
 A modular, production-ready Python CLI application for placing **MARKET** and **LIMIT** futures orders on the [Binance Futures Testnet](https://testnet.binancefuture.com/) (USDT-M).
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
@@ -129,7 +131,7 @@ Make sure you are running commands from the directory **containing** the `tradin
 # Make sure you are in: C:\Users\vishu\Downloads\New folder
 ```
 
-### ⚡ 1. Interactive Mode Wizard (Highly Recommended)
+### 1. Interactive Mode Wizard (Highly Recommended)
 If you run the CLI without any arguments or options, it launches a user-friendly, interactive step-by-step menu. You don't need to specify flags or parameters!
 
 ```bash
@@ -182,7 +184,7 @@ python -m trading_bot.cli ping --verbose
 
 ---
 
-### 💡 Tips & Common Pitfalls
+### Tips & Common Pitfalls
 
 - **ModuleNotFoundError / No module named 'trading_bot'**:
   This happens if you run the command while inside the `trading_bot` directory. Run `cd ..` to go to the parent directory, then try again.
